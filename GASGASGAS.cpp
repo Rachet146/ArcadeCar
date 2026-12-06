@@ -4,7 +4,11 @@
 #define WIDTH 640
 #define HEIGHT 480
 constexpr float HORIZON = HEIGHT / 2.0f;
-
+/*
+    Primero de todo, perdon por el espaguetti aqui presenciado.
+    Segundo, Esto ha sido hecho gracias a la guia de code it yourself, aunque he freestyleado un poco
+    Tercero, no sé como funcionan las CMakeLists, ayuda.
+*/
 class Car
 {
     public:
@@ -33,6 +37,7 @@ class Car
             fposition = playercurvature - Curvature;
             nposition = WIDTH/2 + ((WIDTH*fposition)/2) -7;
             carrect.SetPosition(Vector2(nposition, HEIGHT-100));
+            //si, el coche es un cuadrado, me da pereza meter una imagen de coche, hay que ecghar imaginaciona la vida
             carrect.Draw();
         }
         void Updatedistance(Input& input, float dt, std::vector<Vector2> Track)
